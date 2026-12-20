@@ -1,0 +1,6 @@
+id=mic_secundario
+name=Microfono secundario solamente
+version=v1.0
+versionCode=1
+author=Freebuff
+description=Silencia el microfono principal y deja activo solo el secundario. Galaxy A23 4G con One UI 7 y KernelSU.
